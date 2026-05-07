@@ -85,7 +85,6 @@ function App() {
         <Projects       />
         <Experience     />
         <Resume         />
-        <Certifications />
         <Contact        />
       </main>
 
